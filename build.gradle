@@ -14,11 +14,10 @@ java { toolchain {
 
 repositories {
     mavenCentral()
-    maven { url 'https://hub.spigotmc.org/nexus/content/repositories/snapshots/' }
-    maven { url 'https://repo.extendedclip.com/content/repositories/placeholderapi/' }
+    maven { url 'https://hub.spigotmc.org/nexus/content/repositories/snapshots' }
     maven { url 'https://mvnrepository.com/artifact/org.springframework/spring-expression'}
+    maven { url "https://repo.helpch.at/releases" }
 }
-
 dependencies {
     testCompileOnly 'org.spigotmc:spigot-api:1.16.5-R0.1-SNAPSHOT'
 
@@ -30,7 +29,7 @@ dependencies {
     compileOnly 'org.spigotmc:spigot-api:1.16.5-R0.1-SNAPSHOT'
     compileOnly 'org.apache.logging.log4j:log4j-core:2.22.0'
     compileOnly 'org.apache.logging.log4j:log4j-api:2.22.0'
-    compileOnly 'me.clip:placeholderapi:2.11.4'
+    compileOnly "me.clip:placeholderapi:2.11.5"
 }
 
 tasks.register('replaceTokens', Copy) {
